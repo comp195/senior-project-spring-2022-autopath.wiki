@@ -1,4 +1,4 @@
-# Welcome to AutoPath Project Wiki Page
+# Welcome to AutoPath Project's First Wiki Page
 
 ## Completed Activities 
 * ### Created Gantt Chart
