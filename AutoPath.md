@@ -1,4 +1,4 @@
-# AutoPath Project
+## Developers
 
 Bikram Chatterjee (b_chatterjee@u.pacific.edu) \
 Lalit Vaidya (l_vaidya@u.pacific.edu) \
