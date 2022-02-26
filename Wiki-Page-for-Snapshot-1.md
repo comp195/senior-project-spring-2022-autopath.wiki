@@ -22,7 +22,7 @@ Dates Covered: 6 Feb 2022 - 27 Feb 2022
     Code Algorithms implementations \
     Code Random Maze Generation
 
-# Challenges and Concerns# 
+# Challenges and Concerns 
 * ### VR Application Follow Up
     Understanding XR library \
     Displaying the algorithms into the mazes
