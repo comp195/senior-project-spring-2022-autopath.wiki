@@ -10,24 +10,29 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
 * ### Created the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
 * ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
 * ### Web Application Follow Up 
-    Completed the login page
+    * Completed the login page
 * ### VR Application Follow Up
-    Created initial space for the user to walk around \
-    Added a sample maze for the user 
+    * Created initial space for the user to walk around
+    * Added a sample maze for the user 
 
 # Activities behind schedule
+* ### Web Application Follow Up
+    * Everything is up to date
 * ### VR Application Follow Up
-    Code and Display Random Maze Generation
+    * Code and Display Random Maze Generation is in progress
 
 # Tasks to be completed for next snapshot
 * ### VR Application Follow Up
-    Code Algorithms implementations \
-    Code and Display Random Maze Generation
+    * Code Algorithms implementations
+    * Code and Display Random Maze Generation
 * ### Web Application Follow Up
-    Code Algorithms implementations \
-    Code Random Maze Generation
+    * Code Algorithms implementations
+    * Code Random Maze Generation
 
 # Challenges and Concerns 
+* ### Web Application Follow Up
+    * Implementation of visualization for various algorithms 
+    * Deploying the web application to AWS
 * ### VR Application Follow Up
-    Understanding XR library \
-    Displaying the algorithms into the mazes
+    * Understanding XR library 
+    * Displaying the algorithms into the mazes
