@@ -1,5 +1,7 @@
 # Welcome to AutoPath Project's First Wiki Page
 
+Dates Covered: 6 Feb 2022 - 27 Feb 2022
+
 ## Completed Activities 
 * Created Gantt Chart
 * Created the Readme file for the Repository in GitHub
