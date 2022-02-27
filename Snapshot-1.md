@@ -9,7 +9,7 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
 
 * ### Created the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
 * ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
-* ### Web Application Follow Up 
+* ### Web Application 
     * Designed the login/registration page
     * Added dynamic content to login/registration
     * Implemented checks to authenticate the user and accept valid email and passwords during registration
@@ -19,7 +19,7 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
 
 
 
-* ### VR Application Follow Up
+* ### VR Application
     * Created initial space for the user to walk around
     * Added a sample maze for the user 
 
