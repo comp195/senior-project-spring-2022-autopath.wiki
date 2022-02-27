@@ -31,7 +31,8 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
 
 # Challenges and Concerns 
 * ### Web Application Follow Up
-    * Implementation of visualization for various algorithms 
+    * Dynamic content resizing
+    * Implementing MySQL database to store user data
     * Deploying the web application to AWS
 * ### VR Application Follow Up
     * Understanding XR library 
