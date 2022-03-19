@@ -33,3 +33,10 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
     * Add ability for the user to dynamically add and remove nodes
     * UI design of the web application
     * AWS deployment
+
+# Challenges and Concerns 
+* ### Web Application Follow Up
+    * Integrating React with login/registration page
+    * Deploying website to AWS
+    * Making the grid expandable
+    * Saving user mazes in JSON format
