@@ -40,3 +40,6 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
     * Deploying website to AWS
     * Making the grid expandable
     * Saving user mazes in JSON format
+* ### VR Application Follow Up
+    * Doing the UI of the VR Application
+    * Adding the nodes in the mazes
