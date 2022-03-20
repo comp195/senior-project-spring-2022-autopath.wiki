@@ -43,3 +43,5 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
 * ### VR Application Follow Up
     * Doing the UI of the VR Application
     * Adding the nodes in the mazes
+    * generating a random maze every time. 
+    * Create point to point animation that doesn't run through the walls
