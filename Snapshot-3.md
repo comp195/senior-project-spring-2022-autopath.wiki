@@ -5,6 +5,8 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 ![image](https://user-images.githubusercontent.com/56492292/159104291-38ff5770-2238-4c19-8f3a-118496c2ec4b.png)
 Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8147713/AutoPath.Gantt.Chart.xlsx)
 
+* ### Updated the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
+* ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
 * ### Web Application 
     * Added support for BFS and DFS algorithms
     * Created server on AWS
