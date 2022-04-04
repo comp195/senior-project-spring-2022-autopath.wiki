@@ -2,8 +2,9 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 # Completed Activities 
 * ###  Created Gantt Chart
 
-![image](https://user-images.githubusercontent.com/56492292/159104291-38ff5770-2238-4c19-8f3a-118496c2ec4b.png)
-Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8147713/AutoPath.Gantt.Chart.xlsx)
+<img width="923" alt="Screen Shot 2022-04-03 at 10 36 59 PM" src="https://user-images.githubusercontent.com/56492292/161480461-44e4a0fd-fc7c-4c1c-9129-7340a2c06bcb.png">
+Excel Spreadsheet File download: [AutoPath.Gantt.Chart3.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8406961/AutoPath.Gantt.Chart3.xlsx)
+
 
 * ### Updated the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
 * ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
@@ -18,21 +19,21 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
 
 
 * ### VR Application
-    * Created A* and Dijkstra Algorithm script for testing in 2D Grid
-    * Added a Main Menu to start the Application
+    * Added a randomly generated Maze
+    * User able to change size of the maze
+    * Full Menu for choosing algorithm and settings
 
 # Activities behind schedule
 * ### Web Application Follow Up
     * Integrate React with login/registration page
 * ### VR Application Follow Up
-    * Code and Display Random Maze Generation is in progress
+    * Nodes of the Maze
 
 # Tasks to be completed for next snapshot
 * ### VR Application
     * All of the algorithms implemented in the Application
-    * Random Maze Generation
-    * Add nodes and walls to the maze
-    * UI design of the VR Application
+    * Add nodes to the maze
+    * Add a line that solves the maze
 
 * ### Web Application
     * Add ability for the user to dynamically add and remove nodes
@@ -46,7 +47,5 @@ Excel Spreadsheet File download: [AutoPath Gantt Chart.xlsx](https://github.com/
     * Making the grid expandable
     * Saving user mazes in JSON format
 * ### VR Application Follow Up
-    * Doing the UI of the VR Application
     * Adding the nodes in the mazes
-    * generating a random maze every time. 
     * Create point to point animation that doesn't run through the walls
