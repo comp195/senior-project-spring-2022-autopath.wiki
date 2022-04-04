@@ -4,7 +4,7 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 
 <img width="923" alt="Screen Shot 2022-04-03 at 10 36 59 PM" src="https://user-images.githubusercontent.com/56492292/161480461-44e4a0fd-fc7c-4c1c-9129-7340a2c06bcb.png">
 Excel Spreadsheet File download:
-[AutoPath.Gantt.Chart3.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8406977/AutoPath.Gantt.Chart3.xlsx)
+[AutoPath.Gantt.Chart3.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/documentation/AutoPath%20Gantt%20Chart.xlsx)
 
 
 
