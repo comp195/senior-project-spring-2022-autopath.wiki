@@ -7,7 +7,6 @@ Excel Spreadsheet File download:
 [AutoPath.Gantt.Chart3.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/documentation/AutoPath%20Gantt%20Chart.xlsx)
 
 
-
 * ### Updated the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
 * ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
 * ### Web Application 
