@@ -2,9 +2,11 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 # Completed Activities 
 * ###  Created Gantt Chart
 
-<img width="923" alt="Screen Shot 2022-04-03 at 10 36 59 PM" src="https://user-images.githubusercontent.com/56492292/161480461-44e4a0fd-fc7c-4c1c-9129-7340a2c06bcb.png">
+<img width="923" alt=
+![image](https://user-images.githubusercontent.com/56519450/161483813-3e8fa526-8513-4f0e-9129-c485470af72f.png)
+>
 Excel Spreadsheet File download:
-[AutoPath.Gantt.Chart3.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/documentation/AutoPath%20Gantt%20Chart.xlsx)
+[AutoPath Gantt Chart.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8147713/AutoPath.Gantt.Chart.xlsx)
 
 
 * ### Updated the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
