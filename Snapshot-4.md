@@ -14,6 +14,8 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
     * Secured website using Certbot SSL certificate to enable HTTPS
     * Made grid expandable
     * Unified login/registration with main page using React
+* ### Poster
+    * Check it out here : [poster](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/documentation/poster.pdf)
 
 
 * ### VR Application
