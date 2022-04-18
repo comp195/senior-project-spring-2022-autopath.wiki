@@ -11,13 +11,9 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 * ### Updated the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
 * ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
 * ### Web Application 
-    * Added support for BFS and DFS algorithms
-    * Created server on AWS
-    * Installed and configured Apache web server
-    * Assigned public IP to server
-    * Assigned Tiger Enterprises domain to public IP
-    * Made the login/registration part of website live
-
+    * Secured website using Certbot SSL certificate to enable HTTPS
+    * Made grid expandable
+    * Unified login/registration with main page using React
 
 
 * ### VR Application
@@ -27,15 +23,13 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 
 # Activities behind schedule
 * ### Web Application Follow Up
-    * Integrate React with login/registration page
+    * Create a menu bar
+    * Saving user mazes in JSON format
 * ### VR Application Follow Up
     * Nodes of the Maze
 
 # Challenges and Concerns 
 * ### Web Application Follow Up
-    * Integrating Node.js on AWS
-    * Integrating React with login/registration page
-    * Making the grid expandable
     * Saving user mazes in JSON format
 * ### VR Application Follow Up
     * Adding the nodes in the mazes
