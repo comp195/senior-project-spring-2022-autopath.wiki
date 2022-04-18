@@ -4,7 +4,8 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 
 ![image](https://user-images.githubusercontent.com/56492292/163756436-38c6dbfb-5da8-42c8-8807-ef9b242bbf64.png)
 
-[AutoPath Gantt Chart.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8147713/AutoPath.Gantt.Chart.xlsx)
+[AutoPath.Gantt.Chart.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8503580/AutoPath.Gantt.Chart.xlsx)
+
 
 
 * ### Updated the Readme file for the Repository in GitHub [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/README.md)
