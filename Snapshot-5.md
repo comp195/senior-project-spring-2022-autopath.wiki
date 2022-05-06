@@ -24,6 +24,9 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
     * User able to see line appear after 10 seconds
 
 
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/56492292/167117056-679e9954-53b7-436c-ab9d-54a5962ccfcc.gif)
+
+
 # Activities behind schedule
 * ### Web Application Follow Up
     * Create a menu bar
