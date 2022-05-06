@@ -18,3 +18,5 @@ AutoPath is a web and VR-based application that visualizes pathfinding algorithm
 [Project Snapshot 3](https://github.com/comp195/senior-project-spring-2022-autopath/wiki/Snapshot-3)
 
 [Project Snapshot 4](https://github.com/comp195/senior-project-spring-2022-autopath/wiki/Snapshot-4)
+
+[Project Snapshot 5](https://github.com/comp195/senior-project-spring-2022-autopath/wiki/Snapshot-5)
