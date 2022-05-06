@@ -2,9 +2,10 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 # Completed Activities 
 * ###  Created Gantt Chart
 
-![image](https://user-images.githubusercontent.com/56492292/163756436-38c6dbfb-5da8-42c8-8807-ef9b242bbf64.png)
+![image](https://user-images.githubusercontent.com/56492292/167111919-2b61fe06-4877-44c2-a7da-fb44cf905ac8.png)
+[AutoPath.Gantt.Chart (1).xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8639215/AutoPath.Gantt.Chart.1.xlsx)
 
-[AutoPath.Gantt.Chart.xlsx](https://github.com/comp195/senior-project-spring-2022-autopath/files/8503580/AutoPath.Gantt.Chart.xlsx)
+
 
 
 
