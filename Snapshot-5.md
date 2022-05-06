@@ -20,20 +20,11 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 
 
 * ### VR Application
-    * added a new skybox
-    * fixed laser pointer issue that caused the user to not be able to click on menu buttons
-    * added a star test scene that shows a line running through the maze
+    * Line displays shortest path
+    * User able to see line appear after 10 seconds
+
 
 # Activities behind schedule
 * ### Web Application Follow Up
     * Create a menu bar
     * Saving user mazes in JSON format
-* ### VR Application Follow Up
-    * Nodes of the Maze
-
-# Challenges and Concerns 
-* ### Web Application Follow Up
-    * Saving user mazes in JSON format
-* ### VR Application Follow Up
-    * Adding the nodes in the mazes
-    * Create point to point animation that doesn't run through the walls
