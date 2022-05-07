@@ -37,7 +37,7 @@ The following checks have been conducted to ensure that the user experience of t
 
 ## Security Check for SSL Certificate responsible for enabling HTTPS
 We were able to utilize Qualys's SSL Server Test to obtain an "A" security score. This result can be recreated by visiting the following link:
-* https://www.ssllabs.com/ssltest/analyze.html?d=autopath.tigerenterprises.org
+* [Qualys SSL Report for autopath.tigerenterprises.org](https://www.ssllabs.com/ssltest/analyze.html?d=autopath.tigerenterprises.org)
 
 
 
