@@ -13,7 +13,7 @@
 * In addition to this, the command prompt will print out a message stating that the start button has been clicked. 
 * After all these actions have been done, the scene should be able to switch to the algorithm menu smoothly.  
 
-# Usability Testing for Astar Button
+## Usability Testing for Astar Button
 * We added a Test scene for the Astar Algorithm, the AStar button will have the same test as the start button. 
 * As for the start button, the major difference is that we would have to account for the maze being generated after the button is clicked. 
 * Once the scene changes to the Astar scene, a maze should generate and the algorithm should visualize the entire maze. 
