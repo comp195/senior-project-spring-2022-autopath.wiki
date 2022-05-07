@@ -1,0 +1,29 @@
+# AutoPath Website Testing and Evaluation
+The following sections consists of all tests and evaluation criteria that were conducted for the web implementation of AutoPath
+
+## Functionality Tests
+The following tests were conducted to ensure that the core functions of the website are operating according to the desired specification
+
+### Link testing
+The following link has been tested and verified to be working
+* https://autopath.tigerenterprises.org
+
+## Forms testing
+The forms responsible for user login and registration have been tested and verified for the following categories
+* Registration page only accepts letters for first name and last name fields
+* Registration page verifies that the user has entered a valid email address
+* Registration page verifies that the password entered a password with at least 5 characters, 1 uppercase letter, 1 lowercase letter, and 1 digit
+* Registration page sanitizes the input for all form fields
+* Login page sanitizes the input for all form fields
+
+## Cookies testing
+* Cookies containing user credentials are stored during registration
+
+## HTML/CSS validation
+* There are no HTML or CSS syntax errors
+
+## Usability Tests
+The following checks have been conducted to ensure that the user experience of the website meets the highest standards
+
+
+
