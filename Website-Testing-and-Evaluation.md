@@ -34,6 +34,7 @@ The following checks have been conducted to ensure that the user experience of t
 * Clicking on the "Mazes" button produces a dropdown list containing the various maze generation algorithms
 * Clicking on the "Generate <Algorithm> Maze" correctly generates the maze and maze generation visualization
 * Clicking on the "Clear All" button correctly clears all walls and visualization tracks
+* Users are able to set different speeds for the visualization
 
 ## Security Check for SSL Certificate responsible for enabling HTTPS
 We were able to utilize Qualys's SSL Server Test to obtain an "A" security score. The report can be accessed via the following link:
