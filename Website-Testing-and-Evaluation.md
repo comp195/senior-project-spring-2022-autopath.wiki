@@ -8,7 +8,7 @@ The following tests were conducted to ensure that the core functions of the webs
 The following link has been tested and verified to be working
 * https://autopath.tigerenterprises.org
 
-## Forms testing
+### Forms testing
 The forms responsible for user login and registration have been tested and verified for the following categories
 * Registration page only accepts letters for first name and last name fields
 * Registration page verifies that the user has entered a valid email address
@@ -16,14 +16,26 @@ The forms responsible for user login and registration have been tested and verif
 * Registration page sanitizes the input for all form fields
 * Login page sanitizes the input for all form fields
 
-## Cookies testing
+### Cookies testing
 * Cookies containing user credentials are stored during registration
 
-## HTML/CSS validation
+### HTML/CSS validation
 * There are no HTML or CSS syntax errors
 
 ## Usability Tests
 The following checks have been conducted to ensure that the user experience of the website meets the highest standards
+* All clickable buttons are functional and easy to use
+* All images and figures can clearly be seen by the user
+* No grammar or spelling mistakes are present
+* User can click on a specific grid cell to create a wall
+* User can click on a grid cell containing a wall to remove the wall
+* Clicking on the "Algorithms" button produces a dropdown list containing the various algorithms
+* Clicking on the "Visualize <Algorithm>" correctly generates the algorithm visualization
+* Clicking on the "Mazes" button produces a dropdown list containing the various maze generation algorithms
+* Clicking on the "Generate <Algorithm> Maze" correctly generates the maze and maze generation visualization
+* Clicking on the "Clear All" button correctly clears all walls and visualization tracks
+
+
 
 
 
