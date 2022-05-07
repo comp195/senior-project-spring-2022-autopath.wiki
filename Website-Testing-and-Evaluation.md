@@ -23,7 +23,7 @@ The forms responsible for user login and registration have been tested and verif
 * There are no HTML or CSS syntax errors
 
 ## Usability Tests
-The following checks have been conducted to ensure that the user experience of the website meets the highest standards
+The following checks have been conducted to ensure that the user experience of the website meets the highest standards:
 * All clickable buttons are functional and easy to use
 * All images and figures can clearly be seen by the user
 * No grammar or spelling mistakes are present
@@ -47,3 +47,6 @@ A snapshot of the report can also be found below
 ![Qualys SSL Report](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/website_evaluation/ssl_certificate.png)
 
 Figure 1: Qualys SSL Report
+
+
+All other test and evaluation related files are located in the website_evaluation folder of the repository
