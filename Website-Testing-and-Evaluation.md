@@ -39,9 +39,8 @@ The following checks have been conducted to ensure that the user experience of t
 We were able to utilize Qualys's SSL Server Test to obtain an "A" security score. This result can be recreated by visiting the following link:
 * [Qualys SSL Report for autopath.tigerenterprises.org](https://www.ssllabs.com/ssltest/analyze.html?d=autopath.tigerenterprises.org)
 
+A snapshot of the report can also be found below
 
+![Qualys SSL Report](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/website_evaluation/ssl_certificate.png)
 
-
-
-
-
+Figure 1: Qualys SSL Report
