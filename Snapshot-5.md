@@ -15,8 +15,10 @@ Dates Covered: 20 Mar 2022 - 3 April 2022
 * ### Added Project Artifacts in the Repository [(Link)](https://github.com/comp195/senior-project-spring-2022-autopath/tree/master/documentation)
 * ### Web Application 
     * Secured website using Certbot SSL certificate to enable HTTPS
-    * Made grid expandable
-    * Unified login/registration with main page using React
+    * Conducted extensive testing to ensure that all parts of the website are functional
+    * Modified colors of algorithm visualization
+    * Modified color of wall
+
 * ### Poster
     * Check it out here : [poster](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/documentation/poster.pdf)
 
