@@ -1,4 +1,4 @@
-# AutoPath Website Testing and Evaluation
+# Website Testing and Evaluation
 The following sections consists of all tests and evaluation criteria that were conducted for the web implementation of AutoPath
 
 ## Functionality Tests
