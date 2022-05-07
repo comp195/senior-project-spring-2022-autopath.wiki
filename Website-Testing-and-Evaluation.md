@@ -36,8 +36,11 @@ The following checks have been conducted to ensure that the user experience of t
 * Clicking on the "Clear All" button correctly clears all walls and visualization tracks
 
 ## Security Check for SSL Certificate responsible for enabling HTTPS
-We were able to utilize Qualys's SSL Server Test to obtain an "A" security score. This result can be recreated by visiting the following link:
-* [Qualys SSL Report for autopath.tigerenterprises.org](https://www.ssllabs.com/ssltest/analyze.html?d=autopath.tigerenterprises.org)
+We were able to utilize Qualys's SSL Server Test to obtain an "A" security score. The report can be accessed via the following link:
+* [Qualys SSL Report for autopath.tigerenterprises.org](https://github.com/comp195/senior-project-spring-2022-autopath/blob/master/website_evaluation/SSL_Certificate_of_the_Website.pdf)
+
+The report can also be recreated directly on [Qualys's Website](https://www.ssllabs.com/ssltest/analyze.html?d=autopath.tigerenterprises.org)
+
 
 A snapshot of the report can also be found below
 
